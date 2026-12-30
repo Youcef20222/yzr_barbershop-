@@ -6,7 +6,7 @@
     {
       "binding": "DB",
       "database_name": "yzr-barbershop31",
-      "database_id": "REMPLACER_PAR_UUID_D1",
+      "database_id": "9601b195-0a1b-4a3b-88ed-e2efc84bcd32",
       "migrations_dir": "drizzle"
     }
   ],
